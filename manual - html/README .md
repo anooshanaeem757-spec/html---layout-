@@ -12,4 +12,3 @@ This folder contains manually coded HTML pages:
 - Focused on form elements and product layout basics
 
 ## Video Link
-Paste your YouTube link here after recording.

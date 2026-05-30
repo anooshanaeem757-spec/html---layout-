@@ -15,4 +15,3 @@
 - Understood difference between manual vs AI coding
 
 ## Video Link
-Paste YouTube unlisted link here.
